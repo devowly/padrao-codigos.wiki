@@ -1,2 +1,3 @@
 ### Documentação para codificação.
-[Variaveis, funções, métodos e classes.](https://github.com/devowly/padrao-codigos/wiki/Nomea%C3%A7%C3%A3o-para-variaveis,-fun%C3%A7%C3%B5es,-m%C3%A9todos-e-classes)
+Temos aqui este projeto de documentação que busca a organização, sendo assim, nós pensamos em padronizar a codificação. Isto é importantíssimo para mantermos o nosso código coeso.
+- [Como nomear nossas variaveis, funções, métodos e classes?](https://github.com/devowly/padrao-codigos/wiki/Nomea%C3%A7%C3%A3o-para-variaveis,-fun%C3%A7%C3%B5es,-m%C3%A9todos-e-classes)
