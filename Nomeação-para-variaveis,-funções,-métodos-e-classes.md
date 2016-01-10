@@ -1,4 +1,5 @@
-- Para nomear nossas funções, métodos e varivaveis utilizaremos a forma camelCase. Exemplo: `var nomeDaNossaVar;`
+- Para nomear nossas varivaveis utilizaremos a forma camelCase. Exemplo: `var nomeDaNossaVar;`
+- Para nomear nossas funções e métodos utilizaremos a forma CamelCase. Exemplo: `var NossaFuncao = function() {};`
 - Aqueles métodos que iniciarem com o underline (_) são métodos privados. Todos os outros serão públicos. Exemplo:
 `_MeuMetodoPrivado();`
 - Para valores textuais iremos utilizar aspas simples. Exemplo:
